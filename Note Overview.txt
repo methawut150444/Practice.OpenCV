@@ -1,0 +1,37 @@
+Anaconda env (workspace) ------------------------------
+
+- Crate env (workspace) with anaconda
+    > conda create --name {env name} python=3.10
+    Ex: conda create --name ai_env python=3.10
+
+- activate env
+    > conda activate {env name}
+    Ex: conda activate ai_env
+
+- deactive
+    > conda deactivate
+
+- check all env that craeted
+    > conda env list
+
+- remove conda env (worksapce)
+    > conda env remove --name {env name}
+    Ex: conda env remove --name ai_env
+
+
+python ------------------------------------------------
+
+- install package
+    > pip install {package name}
+    Ex: pip install opencv-python
+
+- check package (in ai_env) 
+    > pip list (after activate env)
+
+- see package description
+    > pip show {package name}
+    Ex: pip show opencv-python
+
+
+Link Practice:
+https://drive.google.com/drive/u/0/folders/1DfW-jkqdraDPnvjuzZ5PnXFbr8fSVUvo⁩
